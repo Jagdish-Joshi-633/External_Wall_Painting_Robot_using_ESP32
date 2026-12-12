@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "author": "Jagdish Joshi",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 9.6, "left": -139.16, "attrs": {} },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper1",
+      "top": -101.99,
+      "left": 144.43,
+      "attrs": { "size": "17" }
+    },
+    { "type": "wokwi-a4988", "id": "drv1", "top": 72, "left": 72, "attrs": {} },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": -95.8, "left": -153.6, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -160.8,
+      "left": 59.4,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "ultrasonic1",
+      "top": -200.1,
+      "left": -359.3,
+      "attrs": { "distance": "396" }
+    },
+    { "type": "wokwi-a4988", "id": "drv2", "top": 235.2, "left": 206.4, "attrs": {} },
+    {
+      "type": "wokwi-a4988",
+      "id": "drv3",
+      "top": 158.2,
+      "left": -388.2,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drv4",
+      "top": -24.2,
+      "left": -397.8,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper2",
+      "top": -217.19,
+      "left": -594.77,
+      "attrs": { "size": "17" }
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper3",
+      "top": 51.61,
+      "left": 365.23,
+      "attrs": { "size": "17" }
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper4",
+      "top": 278.19,
+      "left": -577.23,
+      "rotate": 180,
+      "attrs": { "size": "17" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text1",
+      "top": -124.8,
+      "left": 230.4,
+      "attrs": { "text": "v1\n" }
+    },
+    { "type": "wokwi-text", "id": "text2", "top": 28.8, "left": 432, "attrs": { "text": "v2" } },
+    {
+      "type": "wokwi-text",
+      "id": "text3",
+      "top": -240,
+      "left": -489.6,
+      "attrs": { "text": "H2" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text4",
+      "top": 278.4,
+      "left": -547.2,
+      "attrs": { "text": "H1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "drv1:ENABLE", "esp:21", "green", [ "h-115.2", "v9.6" ] ],
+    [ "drv1:SLEEP", "drv1:RESET", "green", [ "h0" ] ],
+    [ "drv1:STEP", "esp:18", "green", [ "h-67.2", "v-19.2" ] ],
+    [ "esp:19", "drv1:DIR", "green", [ "h96", "v38.4" ] ],
+    [ "drv1:GND.2", "esp:GND.3", "black", [ "h-143.85", "v9.68" ] ],
+    [ "drv1:GND.1", "esp:GND.3", "black", [ "v19.28", "h-134.25", "v-76.8" ] ],
+    [ "drv1:VDD", "esp:5V", "green", [ "h9.75", "v96.08", "h-316.8", "v-19.2", "h48" ] ],
+    [ "relay1:VCC", "esp:5V", "red", [ "h-48", "v288" ] ],
+    [ "relay1:GND", "esp:GND.1", "black", [ "h-28.8", "v230" ] ],
+    [ "relay1:IN", "esp:22", "green", [ "h-9.6", "v38.2", "h153.6", "v76.8" ] ],
+    [ "drv1:1B", "stepper1:B-", "green", [ "h0" ] ],
+    [ "drv1:1A", "stepper1:B+", "green", [ "h0" ] ],
+    [ "drv1:2A", "stepper1:A+", "green", [ "h0" ] ],
+    [ "drv1:2B", "stepper1:A-", "green", [ "h0" ] ],
+    [ "bz1:2", "relay1:NC", "green", [ "v0" ] ],
+    [ "bz1:1", "relay1:COM", "green", [ "v0" ] ],
+    [ "relay1:NO", "esp:5V", "green", [ "h58.8", "v315", "h-201.6", "v-48" ] ],
+    [ "esp:33", "ultrasonic1:TRIG", "green", [ "h0" ] ],
+    [ "esp:32", "ultrasonic1:ECHO", "green", [ "h0" ] ],
+    [ "ultrasonic1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "ultrasonic1:VCC", "esp:5V", "red", [ "v0" ] ],
+    [ "stepper3:A-", "drv2:2B", "green", [ "v0" ] ],
+    [ "stepper3:A+", "drv2:2A", "green", [ "v0" ] ],
+    [ "stepper3:B-", "drv2:1B", "green", [ "v57.6", "h-201.61" ] ],
+    [ "stepper3:B+", "drv2:1A", "green", [ "v0" ] ],
+    [ "drv2:GND.2", "drv1:GND.2", "black", [ "h-86.25", "v-163.12" ] ],
+    [ "drv2:VDD", "drv1:VDD", "green", [ "h38.55", "v76.88", "h-163.2", "v-240", "h0", "v48" ] ],
+    [ "drv2:GND.1", "drv1:GND.1", "black", [ "v57.68", "h-182.25" ] ],
+    [ "drv2:ENABLE", "esp:5", "green", [ "h-230.4", "v-115.2" ] ],
+    [ "esp:17", "drv2:STEP", "green", [ "h9.6", "v163.2", "h240" ] ],
+    [ "esp:16", "drv2:DIR", "green", [ "h76.8", "v163.2" ] ],
+    [ "drv2:RESET", "drv2:SLEEP", "green", [ "h0" ] ],
+    [ "stepper4:A-", "drv3:2B", "green", [ "v0" ] ],
+    [ "stepper4:A+", "drv3:2A", "green", [ "v0" ] ],
+    [ "stepper4:B+", "drv3:1A", "green", [ "v0" ] ],
+    [ "stepper4:B-", "drv3:1B", "green", [ "v0" ] ],
+    [ "stepper2:A-", "drv4:2B", "green", [ "v0" ] ],
+    [ "stepper2:A+", "drv4:2A", "green", [ "v0" ] ],
+    [ "stepper2:B+", "drv4:1A", "green", [ "v0" ] ],
+    [ "stepper2:B-", "drv4:1B", "green", [ "v0" ] ],
+    [ "drv4:RESET", "drv4:SLEEP", "green", [ "h0" ] ],
+    [ "drv3:SLEEP", "drv3:RESET", "green", [ "h0" ] ],
+    [ "drv3:GND.2", "esp:GND.1", "black", [ "h-38.55", "v67.12", "h163.2", "v-124.8", "h57.6" ] ],
+    [ "drv3:VDD", "esp:5V", "green", [ "h-19.35", "v-38.48", "h115.2", "v76.8" ] ],
+    [ "drv3:GND.1", "esp:GND.1", "black", [ "v0" ] ],
+    [ "drv4:GND.2", "esp:GND.1", "black", [ "h-38.55", "v105.52", "h288", "v19.2" ] ],
+    [ "drv4:VDD", "esp:5V", "green", [ "h-67.35", "v249.52", "h326.25" ] ],
+    [ "drv4:GND.1", "esp:GND.1", "black", [ "v-48.08", "h134.25", "v230.4" ] ],
+    [ "drv4:STEP", "esp:34", "green", [ "h124.8", "v76.8" ] ],
+    [ "drv4:DIR", "esp:35", "green", [ "h28.8", "v86.4" ] ],
+    [ "drv3:DIR", "esp:26", "green", [ "h28.8", "v-9.6" ] ],
+    [ "drv3:STEP", "esp:27", "green", [ "h57.6", "v-28.8" ] ],
+    [ "drv3:ENABLE", "esp:14", "green", [ "h96", "v-76.8" ] ],
+    [ "drv4:ENABLE", "esp:13", "green", [ "h19.2", "v144" ] ]
+  ],
+  "dependencies": {}
+}
