@@ -5,9 +5,9 @@ An ESP32-based robot that automates exterior wall painting to reduce manual effo
 > Final-year project, B.E. Electronics & Telecommunication, Sinhgad College of Engineering, Pune. Sponsored by Fevino Industries LLP.
 
 <!-- ADD: a clear photo or GIF of the working robot, saved as images/robot.jpg -->
-![Robot](images/robot.jpg)
+![Robot](Images/robot.jpg)
 
-**Demo video:** [Watch the demo video](images/demo.mp4)
+**Demo video:** [Watch the demo video](/Project_Demonstration_Video.mp4)
 **Wokwi simulation:** https://wokwi.com/projects/447339841016826881
 
 ## Recognition
