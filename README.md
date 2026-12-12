@@ -7,7 +7,7 @@ An ESP32-based robot that automates exterior wall painting to reduce manual effo
 <!-- ADD: a clear photo or GIF of the working robot, saved as images/robot.jpg -->
 ![Robot](images/robot.jpg)
 
-**Demo video:** ADD YOUTUBE LINK
+**Demo video:** [Watch the demo video](images/demo.mp4)
 **Wokwi simulation:** https://wokwi.com/projects/447339841016826881
 
 ## Recognition
