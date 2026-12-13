@@ -54,11 +54,17 @@ Note: the simulation maps one driver's STEP and DIR to GPIO 34 and 35. These two
 4. Select your ESP32 board and port, then upload the sketch.
 
 ## Results
-<!-- ADD only real, measured values, for example wall area covered, wall height handled or motor speeds. Delete this section if you have none. -->
+<!-- ADD only real, measured values, for example wall area covered, wall height handled or motor speeds. Delete this section if you have none. -->For Results Check the docs folder in that there is project report pdf file.
 
 ## Future work
-- Scale the design for buildings up to 15 floors
-- Replace the wired prototype with a custom PCB
+1. Integration of AI-based surface recognition for adaptive paint flow control.
+2. Implementation of ultrasonic or LiDAR sensors for obstacle detection and avoidance.
+3. Use of solar-powered or battery-based systems for energy efficiency.
+4. Development of automatic paint refill and cleaning mechanisms.
+5. Integration with mobile or web apps for real-time performance analytics.
+6. Upgrading to multi-layer or texture painting with adjustable spray pressure.
+7. Use of machine learning algorithms for optimizing movement patterns and paint 
+consumption
 
 ## Author
 **Jagdish Joshi**, B.E. Electronics & Telecommunication
