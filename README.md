@@ -68,4 +68,4 @@ consumption
 
 ## Author
 **Jagdish Joshi**, B.E. Electronics & Telecommunication
-[LinkedIn](https://linkedin.com/in/jagdish-joshi-4abb1a2a9) | jagdishjoshi.scoe.entc@gmail.com
+[LinkedIn](https://linkedin.com/in/jagdish-joshi-4abb1a2a9) | jagdishmanishjoshi69@gmail.com
